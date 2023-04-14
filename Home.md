@@ -1,1 +1,1 @@
-Welcome to the Manual-GitHut wiki!
+Welcome to the  wiki!
